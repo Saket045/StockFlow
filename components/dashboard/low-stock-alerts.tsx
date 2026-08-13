@@ -31,7 +31,7 @@ export function LowStockAlerts({ products }: LowStockAlertsProps) {
           <CardTitle>Stock Alerts</CardTitle>
           <CardDescription>Items requiring your attention</CardDescription>
         </div>
-        <Button variant="ghost" size="sm" asChild>
+        <Button variant="ghost" size="sm">
           <Link href="/inventory" className="text-xs gap-1">
             View all <ArrowRight className="w-3 h-3" />
           </Link>
